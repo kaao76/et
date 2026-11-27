@@ -1,1 +1,1 @@
-# vite-et-gourmand
+# vie-et-gourmand
